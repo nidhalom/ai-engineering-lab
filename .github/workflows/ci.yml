@@ -14,6 +14,7 @@ jobs:
       matrix:
         include:
           - { dir: eeg-bci/eeg-signal-toolkit, install: 'pip install -e ".[test]"', test: 'pytest -q' }
+          - { dir: eeg-bci/eegnet-pytorch, install: 'pip install torch --index-url https://download.pytorch.org/whl/cpu && pip install -e ".[test]"', test: 'pytest -q' }
           - { dir: rag-llm/bm25-from-scratch, install: 'pip install -e ".[test]"', test: 'pytest -q' }
     defaults:
       run:
