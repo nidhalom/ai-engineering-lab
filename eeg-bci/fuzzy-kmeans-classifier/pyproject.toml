@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fuzzy-kmeans-classifier"
+version = "0.1.0"
+description = "scikit-learn compatible fuzzy classifier: per-class K-Means prototypes with Gaussian membership functions."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "Nidhal Kissoum" }]
+dependencies = ["numpy>=1.26", "scikit-learn>=1.6"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["fuzzy_kmeans"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
